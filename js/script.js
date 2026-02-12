@@ -79,3 +79,7 @@ function renderCertificates(certificates) {
     )
     .join('');
 }
+
+function showMessage() {
+  alert("Terima kasih telah mengunjungi portofolio saya!");
+}
