@@ -1,0 +1,151 @@
+const skills = [
+  { name: 'HTML' },
+  { name: 'CSS' },
+  { name: 'JavaScript' },
+  { name: 'TypeScript' },
+  { name: 'PHP' },
+  { name: 'MySQL' },
+  { name: 'MongoDB' },
+  { name: 'Prisma' },
+  { name: 'Node.js' },
+  { name: 'Git' },
+  { name: 'React' },
+  { name: 'Vite' },
+  { name: 'Next.js' },
+  { name: 'Laravel' },
+  { name: 'Tailwind CSS' },
+  { name: 'UnoCSS' },
+];
+
+const portfolios = [
+  {
+    title: 'Tebak Angka Acak',
+    description: 'Sebuah permainan sederhana berbasis web untuk menebak angka yang dihasilkan secara acak oleh sistem.',
+    img: './public/images/portfolios/tebak-angka-acak.png',
+    technology: ['html', 'css', 'javascript', 'jquery', 'bootstrap'],
+    demo: 'https://tebak-angka-random.vercel.app/',
+    code: 'https://github.com/zhekabaila/Tebak-Angka-Random',
+  },
+  {
+    title: 'Positivus Landing Page',
+    description: 'Implementasi landing page agensi marketing digital dengan desain yang bersih dan responsif.',
+    img: './public/images/portfolios/positivus.png',
+    technology: ['next js', 'unocss', 'typescript'],
+    demo: 'https://positivus-gamma.vercel.app/',
+    code: 'https://github.com/zhekabaila/positivus-next',
+  },
+  {
+    title: 'Ghia Farm',
+    description: 'Project website untuk manajemen atau profil peternakan (WIP).',
+    img: './public/images/portfolios/ghia-farm.png',
+    technology: ['next js', 'unocss', 'typescript'],
+    demo: '',
+    code: '',
+  },
+  {
+    title: 'Pionicon',
+    description: 'Website profil untuk perusahaan kreatif Pionicon.',
+    img: './public/images/portfolios/pionicon.png',
+    technology: ['next js', 'unocss', 'typescript'],
+    demo: 'https://pionicon.vercel.app/',
+    code: '',
+  },
+  {
+    title: 'E-Agenda Kelas',
+    description: 'Sistem manajemen agenda kelas untuk memudahkan pemantauan kegiatan belajar mengajar.',
+    img: './public/images/portfolios/eagenda.png',
+    technology: ['tailwindcss', 'javascript', 'php', 'laravel', 'mysql'],
+    demo: 'https://e-agendakelas.com',
+    code: '',
+  },
+  {
+    title: 'Bookshelf Apps',
+    description: 'Aplikasi pengelolaan rak buku sederhana untuk mencatat daftar bacaan.',
+    img: './public/images/portfolios/bookshelf-apps.png',
+    technology: ['html', 'css', 'javascript'],
+    demo: 'https://bookshelf-apps-zeta.vercel.app/',
+    code: 'https://github.com/zhekabaila/bookshelf-apps',
+  },
+  {
+    title: 'Santay Dulu',
+    description: 'Website informatif atau hiburan untuk melepas penat.',
+    img: './public/images/portfolios/santaydulu.png',
+    technology: ['html', 'css', 'javascript'],
+    demo: 'https://santaydulu.vercel.app/',
+    code: 'https://github.com/zhekabaila/santay-dulu',
+  },
+  {
+    title: 'Notes App (React)',
+    description: 'Aplikasi catatan pribadi yang dibangun menggunakan React dengan fitur CRUD.',
+    img: './public/images/portfolios/notes-react.png',
+    technology: ['react js', 'tailwindcss', 'javascript'],
+    demo: 'https://notes-react-course-dicoding.vercel.app/',
+    code: 'https://github.com/zhekabaila/notes-react-course-dicoding',
+  },
+  {
+    title: 'Kalkulator Segitiga',
+    description: 'Alat bantu hitung matematika untuk mencari luas dan keliling segitiga.',
+    img: './public/images/portfolios/kalkulator_segitiga.png',
+    technology: ['html', 'css', 'javascript'],
+    demo: 'https://revou-fundamental-course.github.io/25-dec-23-zhekabaila/',
+    code: '',
+  },
+  {
+    title: 'Virtual Tour React',
+    description: 'Eksperimen virtual tour sederhana menggunakan library React.',
+    img: './public/images/portfolios/virtualtour.png',
+    technology: ['react js', 'tailwindcss', 'javascript'],
+    demo: 'https://virtualtour-react.vercel.app/',
+    code: '',
+  },
+  {
+    title: 'Trigonometri App',
+    description: 'Aplikasi edukasi untuk mempelajari fungsi dan grafik trigonometri.',
+    img: './public/images/portfolios/trigonometri.png',
+    technology: ['next js', 'tailwindcss', 'typescript'],
+    demo: '',
+    code: '',
+  },
+  {
+    title: 'Geoberas',
+    description: 'Landing page atau dashboard untuk layanan Geoberas.',
+    img: './public/images/portfolios/geoberas.png',
+    technology: ['next js', 'tailwindcss', 'typescript', 'shadcn'],
+    demo: 'https://geoberas.vercel.app/',
+    code: 'https://github.com/zhekabaila/geoberas-next',
+  },
+];
+
+const certificates = [
+  {
+    title: 'Sertifikat Magang di PT. Sawala',
+    img: './public/images/certificate_thumbnails/magang_sawala.png',
+    link: './public/certificates/magang_sawala.pdf',
+  },
+  {
+    title: 'Sertifikat Pelatihan Belajar Dasar Pemrograman Web',
+    img: './public/images/certificate_thumbnails/dasar_pemrograman_web.png',
+    link: './public/certificates/dasar_pemrograman_web.pdf',
+  },
+  {
+    title: 'Sertifikat Pelatihan Belajar Dasar Pemrograman JavaScript',
+    img: './public/images/certificate_thumbnails/dasar_pemrograman_javascript.png',
+    link: './public/certificates/dasar_pemrograman_javascript.pdf',
+  },
+  {
+    title: 'Sertifikat Belajar Membuat Front-End Web Untuk Pemula',
+    img: './public/images/certificate_thumbnails/frontend_web_pemula.png',
+    link: './public/certificates/frontend_web_pemula.pdf',
+  },
+  {
+    title: 'Sertifikat Belajar Membuat Aplikasi Web Dengan React',
+    img: './public/images/certificate_thumbnails/aplikasi_web_dengan_react.png',
+    link: './public/certificates/aplikasi_web_dengan_react.pdf',
+  },
+];
+
+window.portfolioData = {
+  skills,
+  portfolios,
+  certificates
+};
